@@ -1,0 +1,33 @@
+.navbar{
+    background: #313030;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px;
+    align-items: center;
+}
+
+.left{
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.right{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    list-style: none;
+}
+
+.menubtn{
+    display: none;
+}
+
+@media (max-width: 768px){
+    .menubtn{
+        display: flex;
+    }
+    .right{
+        display: none;
+    }
+}
